@@ -55,6 +55,7 @@ return new class extends Migration
 
 ### Bar model (inverse relatie: `belongsTo`)
 fillable aanpassen: user_id toegevoegd
+belongsto toegevoegd
 ```php
 <?php
 
