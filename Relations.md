@@ -160,6 +160,22 @@ class BarSeeder extends Seeder
 ---
 
 ## Stap 5: Controller aanpassen
+<html><body><p>Hier is een overzicht van alle wijzigingen in de : <code codespanviewextension_processed="true">BarController</code></p>
+
+Methode | Wijziging
+-- | --
+index() | Bar::all() → Bar::with('user')->get() (eager loading om N+1 probleem te voorkomen)
+create() | User::all() meegeven aan de view voor de dropdown
+store() | `'user_id' => 'required
+edit() | User::all() meegeven aan de view voor de dropdown
+update() | `'user_id' => 'required
+
+
+<p>En bovenaan de file:</p>
+<div style="background-color:#191a1c;color:#bcbec4">
+ <pre style="font-family:'JetBrains Mono',monospace;font-size:10,5pt;"><span style="color:#cf8e6d;">use </span>App\Models\User;</pre>
+</div>
+</body></html>
 
 ```php
 // ... existing code ...
