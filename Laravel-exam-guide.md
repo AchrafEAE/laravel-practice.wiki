@@ -326,8 +326,6 @@ sounds a bit like a pirate movie title
     }
     ```
     1. `posts.show` view: Laravel (probably) automatically gets a `$post` from the `Post` model (or maybe only when Route::resource is used in web.php)]
-
-niet formen nesten
     ```php
     <a href="./">Return to blogs</a>
     <br>
@@ -342,7 +340,7 @@ niet formen nesten
         {{ $post->body }}
     </p>
     ```
-### 4.3. Create
+### 4.3. Create niet formen nesten
 3. `Create` method returns a view with a form to create a row
     ```php
     public function create()
