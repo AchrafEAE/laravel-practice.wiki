@@ -178,19 +178,22 @@ update() | `'user_id' => 'required
 </body></html>
 
 ```php
-// ... existing code ...
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Bar;
 use App\Models\User;
+use Illuminate\Http\Request;
 
 class BarController extends Controller
 {
     public function index()
     {
         return view('bars.index', [
-            'bars' => Bar::with('user')->get()  // Eager loading!
+            'bars' => Bar::with('user')->get()
         ]);
     }
-
-    // ... existing code ...
 
     public function create()
     {
@@ -210,10 +213,15 @@ class BarController extends Controller
 
         Bar::create($validated);
 
-        return redirect()->route('bars.index');
+        return redirect('/bars');
     }
 
-    // ... existing code ...
+    public function show(Bar $bar)
+    {
+        return view('bars.show', [
+            'bar' => $bar,
+        ]);
+    }
 
     public function edit(Bar $bar)
     {
@@ -238,7 +246,12 @@ class BarController extends Controller
             ->with('success', "Bar $bar->id succesvol bijgewerkt.");
     }
 
-    // ... existing code ...
+    public function destroy(Bar $bar)
+    {
+        $bar->delete();
+        return redirect()->route('bars.index')
+            ->with('success', 'Item succesvol verwijderd.');
+    }
 }
 ```
 
