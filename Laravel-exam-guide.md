@@ -405,7 +405,7 @@ sounds a bit like a pirate movie title
            <input type="submit" value="Submit">
        </form>
        ```
-6. `Update` method saves the modified data from the form and returns a redirect
+6. `Update` method saves the modified data from the form and returns a redirect, na redirect ->route('bars.show', $bar)
     ```php
     public function update(Request $request, Post $post)
     {
