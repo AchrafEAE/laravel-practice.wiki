@@ -325,7 +325,9 @@ sounds a bit like a pirate movie title
         return view('posts.show', ['post' => $post]);
     }
     ```
-    1. `posts.show` view: Laravel (probably) automatically gets a `$post` from the `Post` model (or maybe only when Route::resource is used in web.php)
+    1. `posts.show` view: Laravel (probably) automatically gets a `$post` from the `Post` model (or maybe only when Route::resource is used in web.php)]
+
+niet formen nesten
     ```php
     <a href="./">Return to blogs</a>
     <br>
