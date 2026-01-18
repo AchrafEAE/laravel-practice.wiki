@@ -54,7 +54,7 @@ return new class extends Migration
 ## Stap 2: Model relaties toevoegen
 
 ### Bar model (inverse relatie: `belongsTo`)
-
+fillable aanpassen: user_id toegevoegd
 ```php
 <?php
 
